@@ -1,0 +1,22 @@
+#BlueJ class context
+#Tue Jul 28 13:20:28 NPT 2026
+comment0.target=GymMember
+comment1.params=id name location phoneNumber email gender DOB membershipStartDate
+comment1.target=GymMember(int, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)
+comment10.target=int getAttendance()
+comment11.target=double getLoyaltyPoints()
+comment12.target=boolean getActiveStatus()
+comment13.target=void markAttendance()
+comment14.target=void activeMembership()
+comment15.target=void deactiveMembership()
+comment16.target=void resetMember()
+comment17.target=void display()
+comment2.target=int getId()
+comment3.target=java.lang.String getName()
+comment4.target=java.lang.String getLocation()
+comment5.target=java.lang.String getPhoneNumber()
+comment6.target=java.lang.String getEmail()
+comment7.target=java.lang.String getGender()
+comment8.target=java.lang.String getDOB()
+comment9.target=java.lang.String getMembershipStartDate()
+numComments=18

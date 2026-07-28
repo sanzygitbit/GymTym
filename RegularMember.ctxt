@@ -1,0 +1,20 @@
+#BlueJ class context
+#Tue Jul 28 13:20:27 NPT 2026
+comment0.target=RegularMember
+comment1.params=id name location email phoneNumber gender DOB membershipStartDate referralSource
+comment1.target=RegularMember(int, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String, java.lang.String)
+comment10.params=plan
+comment10.target=java.lang.String upgradePlan(java.lang.String)
+comment11.params=removalReason
+comment11.target=void revertRegularMember(java.lang.String)
+comment12.target=void display()
+comment2.target=int getAttendanceLimit()
+comment3.target=boolean getIsEligibleForUpgrade()
+comment4.target=java.lang.String getRemovalReason()
+comment5.target=java.lang.String getReferralSource()
+comment6.target=java.lang.String getPlan()
+comment7.target=double getPrice()
+comment8.target=void markAttendance()
+comment9.params=plan
+comment9.target=double getPlanPrice(java.lang.String)
+numComments=13

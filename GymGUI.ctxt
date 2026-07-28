@@ -1,0 +1,19 @@
+#BlueJ class context
+#Tue Jul 28 13:41:08 NPT 2026
+comment0.target=GymGUI
+comment1.target=GymGUI()
+comment10.params=args
+comment10.target=void main(java.lang.String[])
+comment2.target=javax.swing.JPanel createAddMemberPanel()
+comment3.params=e
+comment3.target=void actionPerformed(java.awt.event.ActionEvent)
+comment4.params=panel gbc label field row
+comment4.target=void addLabelAndField(javax.swing.JPanel, java.awt.GridBagConstraints, java.lang.String, javax.swing.JTextField, int)
+comment5.params=fields
+comment5.target=void clearFields(javax.swing.JTextField[])
+comment6.target=javax.swing.JPanel createManagePanel()
+comment7.params=e
+comment7.target=void valueChanged(javax.swing.event.ListSelectionEvent)
+comment8.target=GymMember getSelectedMember()
+comment9.target=void displaySelectedMember()
+numComments=11
